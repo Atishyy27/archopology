@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>For You 💛</title>
+<title>For You ✨</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
@@ -14,7 +14,7 @@
 <!-- ================= UNLOCK GATE ================= -->
 <div id="gate" class="gate">
   <div class="gate-card">
-    <div class="gate-emoji">🔒💛</div>
+    <div class="gate-emoji">🔒✨</div>
     <h1 class="gate-title">just for you</h1>
     <p class="gate-sub">a little lock, so this stays only&nbsp;ours<br>where do we met?</p>
     <input id="gateInput" class="gate-input" inputmode="text" maxlength="1" placeholder="•" autocomplete="off" aria-label="unlock code" />
@@ -44,8 +44,54 @@
     <p>Hey,</p>
     <p>I wanted to genuinely apologize for sometimes being unable to reply on time. I know I can be a bit slow to respond and scattered sometimes.</p>
     <p>But please know it's never because I don't care. In fact, you are always on my mind.</p>
-    <p>Since you are such an amazing architect, I thought I'd build you this little site to properly say sorry and ask you something important...</p>
-    <p class="signoff">yours,<br><span>— Atishay 💛</span></p>
+    <p>Since you are such an amazing architect (and an undeniably cool friend), I thought I'd build you this little site to properly say sorry, prove my skills, and ask you something important...</p>
+    <p class="signoff">yours,<br><span>— Atishay ✨</span></p>
+  </div>
+</section>
+
+<!-- ================= PLAYGROUND ================= -->
+<section class="playground">
+  <h2 class="section-title">Before the question... 🎮</h2>
+  <p class="section-note">Let's see if you can beat these mini-games</p>
+
+  <div class="games">
+    <!-- Movie Decoder -->
+    <div class="game-card">
+      <h3>🎬 movie decoder</h3>
+      <p class="game-sub">Guess the movie from the emojis!</p>
+      <div class="movie-game">
+        <div class="movie-emojis" id="movieEmojis">🦇👨🃏</div>
+        <div class="movie-options" id="movieOptions">
+          <!-- buttons injected by JS -->
+        </div>
+        <p class="game-out" id="movieOut">Choose wisely...</p>
+      </div>
+    </div>
+
+    <!-- Squash the bugs -->
+    <div class="game-card">
+      <h3>💻 squash the bugs</h3>
+      <p class="game-sub">Tap the bugs before they ruin the code! (15s)</p>
+      <div class="whack-hud"><b id="bugScore">0</b> squashed &nbsp;·&nbsp; <b id="bugTime">15</b>s</div>
+      <div class="whack-grid" id="bugGrid"></div>
+      <button class="mini-btn" id="bugStart">start compiling ▶</button>
+      <p class="game-out" id="bugOut"></p>
+    </div>
+
+    <!-- Reject Tech Giants -->
+    <div class="game-card flex-game">
+      <h3>😎 too cool for them</h3>
+      <p class="game-sub">Reject these offers like the boss you are.</p>
+      <div class="offer-card" id="offerCard">
+        <div class="offer-logo" id="offerLogo">G</div>
+        <div class="offer-text">
+          <strong>Software Engineer</strong><br>
+          <span id="offerCompany">Google</span>
+        </div>
+      </div>
+      <button class="reject-btn" id="rejectBtn">Reject 🚮</button>
+      <p class="game-out" id="offerOut">Show them who's boss.</p>
+    </div>
   </div>
 </section>
 
@@ -61,7 +107,7 @@
 </section>
 
 <footer class="footer">
-  <p>made with 💛, some code, and hoping you say yes</p>
+  <p>made with ✨, some code, and hoping you say yes</p>
 </footer>
 
 <script src="script.js"></script>
